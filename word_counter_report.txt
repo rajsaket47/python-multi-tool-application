@@ -1,0 +1,31 @@
+
+=============================================
+WORD COUNTER REPORT
+Date: 10-12-2026 20:10:53
+=============================================
+
+Original Text:
+Python is amazing.
+Python is easy to learn.
+I love Python programming.
+
+Total Words: 12
+Total Characters: 70
+Characters Without Spaces: 59
+Total Sentences: 3
+Total Vowels: 19
+Total Consonants: 37
+Longest Word: programming
+Shortest Word: I
+
+Word Frequency:
+python: 3
+is: 2
+amazing: 1
+easy: 1
+to: 1
+learn: 1
+i: 1
+love: 1
+programming: 1
+

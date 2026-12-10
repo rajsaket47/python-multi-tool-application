@@ -1,0 +1,4 @@
+python is easy .
+python is powerful .
+i love python.
+python is fun.
